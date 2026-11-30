@@ -7,14 +7,14 @@ run time. The release does not contain the game. You need your own copy.
 An enhanced version (higher resolution, a wider view, later a higher frame rate; the original art unchanged):
 [F117-2Enhanced](https://github.com/kylofon/F117-2Enhanced) (v0.1.0 released).
 
-Version 0.1.0 (first release, Windows x64). What changed and what is still open: [CHANGELOG.md](CHANGELOG.md).
+Version 0.2.0 (Windows x64). What changed and what is still open: [CHANGELOG.md](CHANGELOG.md).
 
 ## How to play
 
 1. **You need the original game.** Its files, copied from your own installation: `F117.COM`, `SETUP.EXE`,
    `MPS_LOGO.EXE`, `PLAYER.EXE`, `START.EXE`, `VGAME.EXE`, `END.EXE`, `DSWAP.EXE`, `MGRAPHIC.EXE`, `MISC.EXE`, and
    the data files that come with them. The launcher checks the list above and tells you which one is missing.
-2. **Unzip** `F117-SDL3-v0.1.0-win64.zip` into a folder of your choice.
+2. **Unzip** `F117-SDL3-v0.2.0-win64.zip` into a folder of your choice.
 3. **Copy the game files into `Game`**, the folder beside `F-117A Nighthawk.exe` (it is in the zip, with a
    `PUT_GAME_FILES_HERE.txt` note in it). The folder must be writable: the game saves your pilot roster there.
 4. **Run `F-117A Nighthawk.exe`** and press **Play**. The launcher stays open; the game starts in its own window.
@@ -29,20 +29,22 @@ are not yet tested (see the CHANGELOG).
 `F-117A Nighthawk.exe` sets the options and starts `f117.exe`. Everything is remembered in
 `%APPDATA%\F-117A Nighthawk\settings.ini`; delete the file to go back to the defaults.
 
-* **Game files**: **Folder** (default `Game` beside the launcher) and **Program** (`f117.exe` beside it). The line
-  under them names what is missing. **Play** stays greyed out until both are there. The (i) icon next to the
-  folder's Browse button is a reminder that the folder must be writable.
-* **Aspect**: 4:3, as on a VGA monitor (the default), or 1:1 square pixels.
-* **Window size** and **Start in full screen**. Alt+Enter switches full screen in the game.
-* **Sound**: off starts the game without sound.
-* **Game speed** (default **7**): the original paces itself to about 17 frames a second on any fast PC, which makes
-  radar dishes spin far too fast. The value is the number of timer ticks (70 a second) that each frame takes at
-  least: 7 gives about 10 frames a second. The flight model is scaled to the measured rate, so the aircraft still
-  flies at the same speed. **0** is the original pacing, the fast spin of the original on today's PCs.
-* **Key Bindings...**: every action of the game with its key, on four tabs (Flying, Weapons and countermeasures,
-  Views, Displays and game). Click a key's button, press the new key (Shift, Ctrl and Alt can be held with it).
-  **Reset to defaults**, **OK**, **Cancel**. Changed keys are shown in bold and saved in `settings.ini`. The keys that cannot be changed are listed under
-  **Static keys**.
+* **Game files** (the first screen): **Folder** (default `Game` beside the launcher) and **Program** (`f117.exe`
+  beside it). The line under them names what is missing. **Play** stays greyed out until both are there. The (i) icon
+  next to the folder's Browse button is a reminder that the folder must be writable.
+* **Game settings** menu: each item shows its page in the window in place of the first screen; **Apply** saves the
+  page's settings in `settings.ini` and goes back, **Cancel** (or Esc) goes back without changing them.
+  * **Options…**: **Game speed** and **Sound** (off starts the game without sound). **Game speed** (default **7**): the original paces itself to about 17 frames a second on
+    any fast PC, which makes radar dishes spin far too fast. The value is the number of timer ticks (70 a second) that
+    each frame takes at least: 7 gives about 10 frames a second. The flight model is scaled to the measured rate, so
+    the aircraft still flies at the same speed. **0** is the original pacing, the fast spin of the original on today's
+    PCs.
+  * **Graphics…**: **Aspect** (4:3, as on a VGA monitor, the default, or 1:1 square pixels), **Window size** and
+    **Start in full screen** (Alt+Enter switches full screen in the game).
+  * **Key bindings…**: every action of the game with its key, on four tabs (Flying, Weapons and countermeasures,
+    Views, Displays and game). Click a key's button, press the new key (Shift, Ctrl and Alt can be held with it; a key
+    already used asks before it is taken over). Changed keys are shown in bold. The keys that cannot be changed are
+    listed under **Keys that keep their job**. **Default** puts every key back.
 * Hover over an option for a short explanation.
 * **About**: version, author and links.
 
@@ -63,7 +65,7 @@ are not yet tested (see the CHANGELOG).
 | HUD mode / HUD style | `V` / `C` |
 | Pause / sound on and off | Alt+`P` / Alt+`V` |
 
-Alt+Q, Alt+B, Alt+S and Alt+Enter keep their jobs in the game. The launcher's Key Bindings dialog lists the rest
+Alt+Q, Alt+B, Alt+S and Alt+Enter keep their jobs in the game. The launcher's Key bindings page lists the rest
 (56 actions in all) and is the place to change them.
 
 ### Supported game version

@@ -22,7 +22,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 NAME = f"F117-SDL3-v{VERSION}"
 RELEASE = ROOT / "release"
 STAGE = RELEASE / NAME

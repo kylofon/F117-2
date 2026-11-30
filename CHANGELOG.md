@@ -1,10 +1,16 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (2026-11-30)
 
 - The game checks the release of its programs at start and with `--check`: another build (such as the GOG
   `VGAME.EXE` 473.04, which crashed at the first flight frame) stops with a clear message instead of crashing
   (README, "Supported game version"; issue #2).
+- Launcher: the key bindings are now changed on a page in the launcher's window (**Game settings > Key bindings…**) instead
+  of a dialog, with **Default**, **Apply** and **Cancel** (or Esc) as in the Aces of the Pacific launcher; keys are
+  saved only on Apply.
+- Launcher: the first screen shows only the game files; the options moved to **Game settings > Options…** (speed,
+  sound) and **Graphics…** (aspect, window size, full screen), pages with **Apply** and **Cancel** like Key bindings,
+  in a window of one width.
 
 ## 0.1.0 (2026-10-18)
 
